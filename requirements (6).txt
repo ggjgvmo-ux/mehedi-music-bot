@@ -1,0 +1,5 @@
+kurigram
+py-tgcalls
+tgcrypto
+yt-dlp
+SpeechRecognition
